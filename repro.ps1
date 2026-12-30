@@ -43,7 +43,7 @@ try {
     & $adb -s $serial shell monkey -p $package -c android.intent.category.LAUNCHER 1 2>&1 | Out-Null
     Wait-Until { (Get-CreatedCount) -ge 1 } 60 'the app did not start'
     Start-Sleep -Seconds 10
-    "Before a restart of System UI:           activity created $(Get-CreatedCount) time(s)"
+    "Before a restart of System UI:         activity created $(Get-CreatedCount) time(s)"
 
     foreach ($restart in 'first', 'second') {
         $oldId = "$(& $adb -s $serial shell pidof com.android.systemui)".Trim()

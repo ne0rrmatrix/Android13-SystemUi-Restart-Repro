@@ -17,7 +17,7 @@ It takes about 4 minutes. The script creates its own emulator, starts the app, r
 ## Result
 
 ```
-Before a restart of System UI:           activity created 1 time(s)
+Before a restart of System UI:         activity created 1 time(s)
 After the first  restart of System UI: activity created 2 time(s), Android recreated it
 After the second restart of System UI: activity created 2 time(s)
 ```
